@@ -2,7 +2,16 @@
 
 - **배포 주소:** https://home-livid-six.vercel.app/
 - **GitHub 저장소:** https://github.com/dismalvin/home
-- **수정 파일:** `index.html` (이 파일 하나만 수정하면 됩니다)
+- **수정 파일:** `index.html` (본문·디자인·번역 문안) / `vercel.json` (`/en`, `/ja` 주소 연결)
+
+---
+
+## 다국어 (KR / EN / JP)
+
+- 사이트는 한국어·영어·일본어 세 가지로 열립니다. 화면 위의 `KR / EN / JP`를 누르면 바로 바뀝니다(모바일은 상단 바, PC는 왼쪽 내비게이션 위).
+- 주소로도 열립니다: `https://home-livid-six.vercel.app/en`, `/ja` (또는 `?lang=en`, `?lang=ja`). `vercel.json`이 이 주소를 `index.html`로 연결합니다.
+- **한국어 문장은 `index.html` 본문에 그대로** 있고, **영어·일본어 문장은 파일 끝 `<script>` 안 `I18N` 객체**에 있습니다. 한국어를 고칠 때는 본문을, 영어·일본어를 고칠 때는 `I18N`의 `en`/`ja` 항목을 고칩니다.
+- 원제가 확인되지 않은 작품은 추정 번역 없이 한국어 표기 그대로 두었습니다.
 
 ---
 
@@ -16,7 +25,7 @@
 | 출판 | `#publications` | 논문·역서 목록 |
 | 비평 | `#criticism` | 리뷰·기고 목록 |
 | 번역 | `#translation` | 번역 게재·공연 |
-| 심사 & 드라마투르그 | `#activities` | 활동 경력 |
+| 현장 비평 & 드라마투르기 | `#activities` | 활동 경력 |
 | 진행 중 프로젝트 | `#current` | 현재 작업 |
 | 연락처 | `#contact` | 이메일, 링크 |
 
